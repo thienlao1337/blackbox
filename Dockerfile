@@ -14,6 +14,8 @@ COPY pyproject.toml README.md ./
 COPY src ./src
 RUN pip install --no-cache-dir ".[server]"
 COPY --from=ui /web/dist ./web/dist
+# the database lives in /data; the unprivileged user must own it to create the file
+RUN mkdir -p /data && chown blackbox:blackbox /data
 USER blackbox
 VOLUME ["/data"]
 EXPOSE 7700

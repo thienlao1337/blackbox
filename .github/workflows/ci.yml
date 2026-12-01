@@ -35,6 +35,19 @@ jobs:
       - run: npm test
       - run: npm run build
 
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t blackbox .
+      - name: Container starts, serves the UI and accepts recordings
+        run: |
+          docker run -d --name bb -p 7700:7700 blackbox
+          for i in $(seq 30); do curl -sf localhost:7700/healthz && break; sleep 1; done
+          curl -sf localhost:7700/ > /dev/null
+          pip install -e . && python -m blackbox.demo --runs 5 --post http://127.0.0.1:7700
+          curl -sf "localhost:7700/v1/runs?limit=1" | grep -q run_id
+
   # Static demo with simulated recordings, published to GitHub Pages from main.
   pages:
     if: github.ref == 'refs/heads/main'
