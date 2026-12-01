@@ -1,0 +1,36 @@
+[project]
+name = "blackbox-recorder"
+version = "0.1.0"
+description = "A flight recorder for LLM agents: record every model and tool call, replay runs on a timeline, flag loops, retry storms and context bloat."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = ["httpx>=0.27"]
+
+[project.optional-dependencies]
+server = ["fastapi>=0.115", "uvicorn[standard]>=0.30", "aiosqlite>=0.20", "pydantic>=2.7"]
+dev = ["blackbox-recorder[server]", "pytest>=8", "pytest-asyncio>=1.0", "ruff>=0.6"]
+
+[project.scripts]
+blackbox-server = "blackbox.server.__main__:main"
+blackbox-demo = "blackbox.demo:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/blackbox"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "ASYNC"]

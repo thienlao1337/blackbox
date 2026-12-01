@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/data.ts","./src/env.d.ts","./src/main.tsx","./src/types.ts","./src/components/Annunciator.tsx","./src/components/Casing.tsx","./src/components/FlightLog.tsx","./src/components/RunView.tsx","./src/components/Tape.tsx","./src/lib/format.ts","./src/lib/lib.test.ts","./src/lib/tape.ts","./vite.config.ts"],"version":"5.8.3"}
