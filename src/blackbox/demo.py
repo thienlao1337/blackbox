@@ -13,6 +13,7 @@ import argparse
 import json
 import random
 import time
+from pathlib import Path
 from typing import Any
 
 import httpx
@@ -280,6 +281,7 @@ def main() -> None:
     args = parser.parse_args()
     spans = generate(args.runs, args.seed)
     if args.json:
+        Path(args.json).parent.mkdir(parents=True, exist_ok=True)
         with open(args.json, "w", encoding="utf-8") as f:
             json.dump(to_static(spans), f, separators=(",", ":"))
         print(f"wrote {args.json}: {len({s['run_id'] for s in spans})} runs, {len(spans)} spans")
