@@ -20,6 +20,8 @@ prove it.
 
 </details>
 
+> **How this was built:** developed with Claude Code as a coding agent; the architecture, the review of every change and the tests are my responsibility.
+
 ## Why
 
 An agent rarely crashes. It calls the same tool four times because it doesn't trust the answer,
