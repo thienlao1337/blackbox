@@ -119,7 +119,7 @@ everything into one HTML file that reads `demo.json`.
 ## Tests
 
 ```bash
-pytest -q              # 32 tests: SDK, analysis rules, collector API, SDK → real collector
+pytest -q              # 34 tests: SDK, analysis rules, collector API, SDK → real collector
 cd web && npm test     # 7 tests: tape layout, ticks, formatting
 ```
 
