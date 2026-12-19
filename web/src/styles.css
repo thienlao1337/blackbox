@@ -11,7 +11,7 @@
   --grid-major: rgba(78, 128, 82, 0.26);
   --ink: #17232a;
   --ink-2: #3f4d55;
-  --muted: #6b7a73;
+  --muted: #525f59;
   --rule: #c5d2bb;
   --casing: #ec5b13;
   --casing-ink: #1b1007;
@@ -25,7 +25,7 @@
   --lamp-off-ink: #8d9a8e;
   --caution: #f4b23a;
   --caution-ink: #3a2500;
-  --warning: #e5483f;
+  --warning: #b02c26;
   --warning-ink: #fff4f2;
   --display-bg: #fbfcf8;
   --display-ink: #17232a;
@@ -38,18 +38,18 @@
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --paper: #0e1419; --paper-2: #131b22; --panel: #151e26; --grid: rgba(120, 170, 200, 0.05); --grid-major: rgba(120, 170, 200, 0.1);
-    --ink: #dbe5ea; --ink-2: #a6b4bc; --muted: #6f808a; --rule: #24323d; --casing: #ff6b1f; --casing-ink: #160b03; --casing-shade: #d9550f;
+    --ink: #dbe5ea; --ink-2: #a6b4bc; --muted: #83949e; --rule: #24323d; --casing: #ff6b1f; --casing-ink: #160b03; --casing-shade: #d9550f;
     --llm: #5cc6ea; --tool: #f0b14a; --step: #b29dff; --err: #ff5a52; --ok: #5ccf8c; --lamp-off: #1b252e; --lamp-off-ink: #4f606b;
-    --caution: #f6b53d; --caution-ink: #2b1b00; --warning: #ff4d43; --warning-ink: #fff1ef; --display-bg: #081014; --display-ink: #9ff0c4;
+    --caution: #f6b53d; --caution-ink: #2b1b00; --warning: #ff4d43; --warning-ink: #1f0302; --display-bg: #081014; --display-ink: #9ff0c4;
     --hi: #ff6b1f; --shadow: 0 1px 0 rgba(0, 0, 0, 0.4), 0 10px 24px -14px rgba(0, 0, 0, 0.8);
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
   --paper: #0e1419; --paper-2: #131b22; --panel: #151e26; --grid: rgba(120, 170, 200, 0.05); --grid-major: rgba(120, 170, 200, 0.1);
-  --ink: #dbe5ea; --ink-2: #a6b4bc; --muted: #6f808a; --rule: #24323d; --casing: #ff6b1f; --casing-ink: #160b03; --casing-shade: #d9550f;
+  --ink: #dbe5ea; --ink-2: #a6b4bc; --muted: #83949e; --rule: #24323d; --casing: #ff6b1f; --casing-ink: #160b03; --casing-shade: #d9550f;
   --llm: #5cc6ea; --tool: #f0b14a; --step: #b29dff; --err: #ff5a52; --ok: #5ccf8c; --lamp-off: #1b252e; --lamp-off-ink: #4f606b;
-  --caution: #f6b53d; --caution-ink: #2b1b00; --warning: #ff4d43; --warning-ink: #fff1ef; --display-bg: #081014; --display-ink: #9ff0c4;
+  --caution: #f6b53d; --caution-ink: #2b1b00; --warning: #ff4d43; --warning-ink: #1f0302; --display-bg: #081014; --display-ink: #9ff0c4;
   --hi: #ff6b1f; --shadow: 0 1px 0 rgba(0, 0, 0, 0.4), 0 10px 24px -14px rgba(0, 0, 0, 0.8);
   color-scheme: dark;
 }
