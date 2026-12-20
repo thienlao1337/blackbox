@@ -109,8 +109,8 @@ on ingest and moving to Postgres.
 Each kind of event has its own shape, not only its own colour, so the tape reads in greyscale
 too: model calls are solid blocks, tool calls are hatched, steps are brackets, the run is a rail
 with end caps, failures carry red hazard hatching. The annunciator panel keeps every failure mode
-in a fixed position, lit or dark. Colours, shapes and type follow the same Material 3 palette as
-my Android app [KeyVault 2FA](https://github.com/thienlao1337/keyvault-2fa), in light and dark.
+in a fixed position, lit or dark. The look (graphite controls, Mulish, a dusk gradient header,
+light and dark) is shared with my expense app [TripLedger](https://github.com/thienlao1337/tripledger).
 Drag along the ruler to scrub: the read head lists what was in flight at that moment.
 `j`/`k` move between runs.
 
