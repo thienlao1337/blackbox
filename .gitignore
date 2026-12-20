@@ -10,3 +10,4 @@ web/node_modules/
 web/dist/
 web/dist-demo/
 web/public/demo.json
+.coverage
