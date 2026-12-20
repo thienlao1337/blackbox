@@ -11,12 +11,12 @@ prove it.
 
 **[Live demo with simulated recordings →](https://thienlao1337.github.io/blackbox/)**
 
-![blackbox at night: a refund agent stuck calling search_policy four times; the LOOP lamp is lit and the four calls glow on the tape](docs/screenshot-dark.png)
+![blackbox in dark theme: a refund agent stuck calling search_policy four times; the LOOP lamp is lit and the four calls glow on the tape](docs/screenshot-dark.png)
 
 <details>
-<summary>Day mode: strip-chart paper</summary>
+<summary>Light theme</summary>
 
-![The same run in day mode](docs/screenshot-light.png)
+![The same run in light theme](docs/screenshot-light.png)
 
 </details>
 
@@ -106,10 +106,11 @@ on ingest and moving to Postgres.
 
 ## The interface
 
-The UI is built around the object it imitates. Each kind of event has its own shape, not only
-its own colour, so the tape reads in greyscale too: model calls are solid blocks, tool calls are
-hatched, steps are brackets, the run is a rail with end caps, failures carry red hazard hatching.
-Day mode is strip-chart recorder paper; night mode is a cockpit panel with phosphor readouts.
+Each kind of event has its own shape, not only its own colour, so the tape reads in greyscale
+too: model calls are solid blocks, tool calls are hatched, steps are brackets, the run is a rail
+with end caps, failures carry red hazard hatching. The annunciator panel keeps every failure mode
+in a fixed position, lit or dark. Colours, shapes and type follow the same Material 3 palette as
+my Android app [KeyVault 2FA](https://github.com/thienlao1337/keyvault-2fa), in light and dark.
 Drag along the ruler to scrub: the read head lists what was in flight at that moment.
 `j`/`k` move between runs.
 
